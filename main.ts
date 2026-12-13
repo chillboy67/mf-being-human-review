@@ -7,7 +7,7 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
 
 const line =
-  '1/5 stars. The hardware needs eight hours of sleep, the software runs on anxiety, and every update is just a new ache; somehow the snacks and the people keep me renewing.';
+  '1/5 stars. Hardware needs eight hours of sleep, software runs on anxiety, and every update adds a new ache; somehow the snacks and the people keep me renewing anyway.';
 
 writeFileSync(outDir + '/entry.txt', line);
 
